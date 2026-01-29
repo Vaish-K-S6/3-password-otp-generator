@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Password & OTP Generator | Vaihit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🔐 Password & OTP Generator</h1>
+
+        <div class="section">
+            <h3>Password Generator</h3>
+            <input type="number" id="passwordLength" placeholder="Enter password length">
+            <button onclick="generatePassword()">Generate Password</button>
+            <p id="passwordResult"></p>
+        </div>
+
+        <div class="section">
+            <h3>OTP Generator</h3>
+            <button onclick="generateOTP()">Generate OTP</button>
+            <p id="otpResult"></p>
+        </div>
+
+        <footer>
+            <p>Built under <strong>Vaihit</strong></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
